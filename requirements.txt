@@ -1,0 +1,13 @@
+# =====================================================================
+#  DESERT BOX (@desertwebstore_bot) - Python Dependencies
+# ---------------------------------------------------------------------
+#  pyTelegramBotAPI : Lightweight wrapper around the Telegram Bot API
+#                     (gives us the `telebot` module, message handlers,
+#                     inline keyboards, etc.)
+#  requests         : Used to call the OMDb REST API for movie metadata.
+#  firebase-admin   : Official Google SDK to talk to the Firebase
+#                     Realtime Database (users, admins, config nodes).
+# =====================================================================
+pyTelegramBotAPI==4.18.0
+requests==2.32.3
+firebase-admin==6.5.0
